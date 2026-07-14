@@ -4,7 +4,7 @@ Galeria estática que reúne, em um só lugar, os prompts de imagens de IA posta
 
 Ele costuma publicar os prompts nos comentários de cada vídeo — e garimpar comentário por comentário não é muito prático. Este projeto organiza tudo em um grid navegável, com busca visual e cópia de prompt em um clique.
 
-🔗 **[Ver site ao vivo](#)** <!-- troque pelo link do deploy -->
+🔗 **[Ver site ao vivo](https://aethael-gallery.vercel.app)** <!-- troque pelo link do deploy -->
 
 ## Funcionalidades
 
